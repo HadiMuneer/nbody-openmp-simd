@@ -1,0 +1,4 @@
+build/tmp/
+*.o
+__pycache__/
+*.bin

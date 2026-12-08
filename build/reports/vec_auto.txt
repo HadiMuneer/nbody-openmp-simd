@@ -1,0 +1,544 @@
+src\nbody.cpp:213:31: missed: couldn't vectorize loop
+src\nbody.cpp:213:31: missed: not vectorized: inner-loop count not invariant.
+src\nbody.cpp:213:31: optimized: loop vectorized using 32 byte vectors and unroll factor 4
+src\nbody.cpp:213:31: optimized: epilogue loop vectorized using 16 byte vectors and unroll factor 2
+src\nbody.cpp:210:23: optimized: loop vectorized using 32 byte vectors and unroll factor 4
+src\nbody.cpp:210:23: optimized: epilogue loop vectorized using 16 byte vectors and unroll factor 2
+src\nbody.cpp:208:15: note: vectorized 2 loops in function.
+src\nbody.cpp:208:15: note: ***** Analysis failed with vector mode V8SI
+src\nbody.cpp:208:15: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:208:15: note: ***** Re-trying analysis with vector mode V16QI
+src\nbody.cpp:208:15: note: ***** Analysis failed with vector mode V16QI
+src\nbody.cpp:208:15: note: ***** Re-trying analysis with vector mode V8QI
+src\nbody.cpp:208:15: note: ***** Analysis failed with vector mode V8QI
+src\nbody.cpp:208:15: note: ***** Re-trying analysis with vector mode V4QI
+src\nbody.cpp:208:15: note: ***** Analysis failed with vector mode V4QI
+src\nbody.cpp:86:23: missed: couldn't vectorize loop
+src\nbody.cpp:87:22: missed: not vectorized: no vectype for stmt: xi_46 = *_3;
+ scalar_type: const double
+src\nbody.cpp:92:27: optimized: loop vectorized using 32 byte vectors and unroll factor 4
+src\nbody.cpp:92:27: optimized: epilogue loop vectorized using 16 byte vectors and unroll factor 2
+src\nbody.cpp:74:13: note: vectorized 1 loops in function.
+src\nbody.cpp:74:13: note: ***** Analysis failed with vector mode V8SI
+src\nbody.cpp:74:13: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:74:13: note: ***** Re-trying analysis with vector mode V16QI
+src\nbody.cpp:74:13: note: ***** Analysis failed with vector mode V16QI
+src\nbody.cpp:74:13: note: ***** Re-trying analysis with vector mode V8QI
+src\nbody.cpp:74:13: note: ***** Analysis failed with vector mode V8QI
+src\nbody.cpp:74:13: note: ***** Re-trying analysis with vector mode V4QI
+src\nbody.cpp:74:13: note: ***** Analysis failed with vector mode V4QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:576:7: note: vectorized 0 loops in function.
+mingw64/include/c++/16.2.0/bits/new_allocator.h:162:68: missed: statement clobbers memory: _25 = operator new (_24);
+mingw64/include/c++/16.2.0/bits/stl_algobase.h:923:11: missed: statement clobbers memory: __builtin_memset (__first_26, 0, _23);
+mingw64/include/c++/16.2.0/bits/stl_vector.h:2206:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+mingw64/include/c++/16.2.0/bits/stl_vector.h:2206:24: note: ***** Analysis failed with vector mode V4DI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:2206:24: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:239:17: missed: statement clobbers memory: _4 = __acrt_iob_func (2);
+src\nbody.cpp:239:17: missed: statement clobbers memory: fprintf (_4, "usage: nbody [--n N] [--steps S] [--dt DT] [--eps EPS] [--seed SEED]\n             [--threads T] [--kernel full|sym-seq|sym-race|sym-atomic|sym-private]\n             [--out state.bin] [--energy]\n");
+src\nbody.cpp:253:83: missed: statement clobbers memory: exit (2);
+src\nbody.cpp:253:83: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:343:23: optimized: loop vectorized using 32 byte vectors and unroll factor 4
+src\nbody.cpp:343:23: optimized: epilogue loop vectorized using 16 byte vectors and unroll factor 2
+src\nbody.cpp:231:79: missed: couldn't vectorize loop
+src\nbody.cpp:231:79: missed: not vectorized: Infinite loop detected.
+src\nbody.cpp:221:23: optimized: loop vectorized using 32 byte vectors and unroll factor 4
+src\nbody.cpp:221:23: optimized: epilogue loop vectorized using 16 byte vectors and unroll factor 2
+src\nbody.cpp:304:29: missed: couldn't vectorize loop
+src\nbody.cpp:304:29: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src\nbody.cpp:328:27: missed: couldn't vectorize loop
+src\nbody.cpp:329:36: missed: not vectorized: no vectype for stmt: _55 = *_319;
+ scalar_type: value_type
+src\nbody.cpp:310:27: missed: couldn't vectorize loop
+src\nbody.cpp:311:16: missed: not vectorized: no vectype for stmt: _16 = *_15;
+ scalar_type: double
+src\nbody.cpp:221:23: optimized: loop vectorized using 32 byte vectors and unroll factor 4
+src\nbody.cpp:221:23: optimized: epilogue loop vectorized using 16 byte vectors and unroll factor 2
+src\nbody.cpp:61:23: missed: couldn't vectorize loop
+src\nbody.cpp:62:16: missed: not vectorized: no vectype for stmt: *_656 = _651;
+ scalar_type: value_type
+src\nbody.cpp:42:69: missed: couldn't vectorize loop
+src\nbody.cpp:42:69: missed: not vectorized: Infinite loop detected.
+mingw64/include/c++/16.2.0/bits/char_traits.h:426:2: missed: couldn't vectorize loop
+mingw64/include/c++/16.2.0/bits/char_traits.h:426:2: missed: not vectorized: Infinite loop detected.
+src\nbody.cpp:245:5: note: vectorized 3 loops in function.
+src\nbody.cpp:245:5: missed: splitting region at control altering definition _485 = std::__cxx11::basic_string<char>::_M_create (&k, &__dnew, 0);
+mingw64/include/c++/16.2.0/bits/char_traits.h:432:49: missed: statement clobbers memory: __builtin_memcpy (&kernel.D.42712._M_local_buf, "full", 4);
+mingw64/include/c++/16.2.0/bits/char_traits.h:396:25: missed: statement clobbers memory: _481 = __builtin_strlen (_5);
+mingw64/include/c++/16.2.0/bits/basic_string.tcc:235:13: missed: not vectorized: statement can throw an exception: _485 = std::__cxx11::basic_string<char>::_M_create (&k, &__dnew, 0);
+mingw64/include/c++/16.2.0/bits/basic_string.tcc:235:13: note: ***** Analysis failed with vector mode V4DI
+mingw64/include/c++/16.2.0/bits/basic_string.tcc:235:13: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+mingw64/include/c++/16.2.0/bits/basic_string.tcc:235:13: missed: splitting region at dominance boundary bb11
+mingw64/include/c++/16.2.0/bits/basic_string.h:265:31: note: ***** Analysis failed with vector mode V4DI
+mingw64/include/c++/16.2.0/bits/basic_string.h:265:31: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+mingw64/include/c++/16.2.0/bits/basic_string.h:265:31: missed: splitting region at dominance boundary bb242
+mingw64/include/c++/16.2.0/bits/char_traits.h:432:49: missed: statement clobbers memory: __builtin_memcpy (_1040, _5, _481);
+mingw64/include/c++/16.2.0/bits/char_traits.h:396:25: missed: statement clobbers memory: _604 = __builtin_strlen (_603);
+mingw64/include/c++/16.2.0/bits/basic_string.h:1871:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::_M_replace (&kernel, 0, __sz_605, _603, _604);
+mingw64/include/c++/16.2.0/bits/char_traits.h:386:25: missed: statement clobbers memory: _556 = __builtin_memcmp (_588, "--threads", __dnew.20_489);
+src\nbody.cpp:259:55: missed: statement clobbers memory: atoi (_587);
+mingw64/include/c++/16.2.0/bits/char_traits.h:386:25: missed: statement clobbers memory: _559 = __builtin_memcmp (_769, "--seed", 6);
+src\nbody.cpp:258:53: missed: statement clobbers memory: seed_281 = strtoull (_571, 0B, 10);
+mingw64/include/c++/16.2.0/bits/char_traits.h:386:25: missed: statement clobbers memory: _543 = __builtin_memcmp (_492, "--eps", 5);
+src\nbody.cpp:257:47: missed: statement clobbers memory: eps_285 = atof (_555);
+mingw64/include/c++/16.2.0/bits/char_traits.h:386:25: missed: statement clobbers memory: _610 = __builtin_memcmp (_905, "--out", 5);
+mingw64/include/c++/16.2.0/bits/char_traits.h:396:25: missed: statement clobbers memory: _623 = __builtin_strlen (_622);
+mingw64/include/c++/16.2.0/bits/basic_string.h:1871:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::_M_replace (&out, 0, __sz_624, _622, _623);
+src\nbody.cpp:256:45: missed: statement clobbers memory: dt_289 = atof (_539);
+mingw64/include/c++/16.2.0/bits/char_traits.h:386:25: missed: statement clobbers memory: _511 = __builtin_memcmp (_445, "--steps", 7);
+src\nbody.cpp:255:51: missed: statement clobbers memory: steps_293 = atoi (_523);
+mingw64/include/c++/16.2.0/bits/char_traits.h:386:25: missed: statement clobbers memory: _495 = __builtin_memcmp (_616, "--n", 3);
+src\nbody.cpp:254:38: missed: statement clobbers memory: n_297 = atoi (_507);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_996, _635);
+src\nbody.cpp:251:23: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:251:23: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:251:23: missed: splitting region at dominance boundary bb10
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode V32QI
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V32QI
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb7
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode V32QI
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V32QI
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb55
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb51
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb45
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb41
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb36
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb62
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb58
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb28
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb22
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb64
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at control altering definition _631 = __acrt_iob_func (2);
+src\nbody.cpp:239:17: missed: not vectorized: statement can throw an exception: _631 = __acrt_iob_func (2);
+src\nbody.cpp:239:17: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:239:17: missed: splitting region at dominance boundary bb66
+src\nbody.cpp:239:17: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:239:17: missed: splitting region at dominance boundary bb73
+src\nbody.cpp:239:17: missed: not vectorized: statement can throw an exception: fprintf (_631, "usage: nbody [--n N] [--steps S] [--dt DT] [--eps EPS] [--seed SEED]\n             [--threads T] [--kernel full|sym-seq|sym-race|sym-atomic|sym-private]\n             [--out state.bin] [--energy]\n");
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&k);
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: missed: splitting region at control altering definition _806 = operator new (_784);
+mingw64/include/c++/16.2.0/bits/stl_algobase.h:923:11: missed: statement clobbers memory: __builtin_memset (prephitmp_1402, 0, _784);
+mingw64/include/c++/16.2.0/bits/stl_algobase.h:923:11: missed: statement clobbers memory: __builtin_memset (prephitmp_1402, 0, _1490);
+mingw64/include/c++/16.2.0/bits/stl_construct.h:133:7: missed: statement clobbers memory: __builtin_memset (prephitmp_1400, 0, _1487);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:162:68: missed: not vectorized: statement can throw an exception: _806 = operator new (_784);
+src\nbody.cpp:42:69: note: ***** Analysis succeeded with vector mode V4DI
+src\nbody.cpp:42:69: note: SLPing BB part
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: Costing subgraph: 
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: node 0000019337034ff8 (max_nunits=4, refcnt=1) vector(4) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: op template: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 0 MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 1 MEM[(struct _Vector_impl_data *)&s + 8B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 2 MEM[(struct _Vector_impl_data *)&s + 8B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 3 MEM[(struct _Vector_impl_data *)&s + 32B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 4 MEM[(struct _Vector_impl_data *)&s + 32B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 5 MEM[(struct _Vector_impl_data *)&s + 32B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 6 MEM[(struct _Vector_impl_data *)&s + 56B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 7 MEM[(struct _Vector_impl_data *)&s + 56B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 8 MEM[(struct _Vector_impl_data *)&s + 56B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 9 MEM[(struct _Vector_impl_data *)&s + 80B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 10 MEM[(struct _Vector_impl_data *)&s + 80B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 11 MEM[(struct _Vector_impl_data *)&s + 80B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 12 MEM[(struct _Vector_impl_data *)&s + 104B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 13 MEM[(struct _Vector_impl_data *)&s + 104B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 14 MEM[(struct _Vector_impl_data *)&s + 104B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 15 MEM[(struct _Vector_impl_data *)&s + 128B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 16 MEM[(struct _Vector_impl_data *)&s + 128B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 17 MEM[(struct _Vector_impl_data *)&s + 128B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 18 MEM[(struct _Vector_impl_data *)&s + 152B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 19 MEM[(struct _Vector_impl_data *)&s + 152B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 20 MEM[(struct _Vector_impl_data *)&s + 152B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 21 MEM[(struct _Vector_impl_data *)&s + 176B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 22 MEM[(struct _Vector_impl_data *)&s + 176B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 23 MEM[(struct _Vector_impl_data *)&s + 176B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 24 MEM[(struct _Vector_impl_data *)&s + 200B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 25 MEM[(struct _Vector_impl_data *)&s + 200B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 26 MEM[(struct _Vector_impl_data *)&s + 200B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 27 MEM[(struct _Vector_impl_data *)&s + 224B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	children 0000019337035098
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: node (constant) 0000019337035098 (max_nunits=1, refcnt=1) vector(4) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	{ 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B }
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: Cost model analysis: 
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: Cost model analysis for part in loop 0:
+  Vector cost: 160
+  Scalar cost: 336
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: Costing subgraph: 
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: node 0000019337035138 (max_nunits=2, refcnt=1) vector(2) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: op template: MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	stmt 0 MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	stmt 1 MEM[(struct _Vector_impl_data *)&s + 224B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	children 00000193370351d8
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: node (constant) 00000193370351d8 (max_nunits=1, refcnt=1) vector(2) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	{ 0B, 0B }
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: Cost model analysis: 
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: Cost model analysis for part in loop 0:
+  Vector cost: 24
+  Scalar cost: 24
+src\nbody.cpp:42:69: note: Costing subgraph: 
+src\nbody.cpp:42:69: note: node 0000019337035318 (max_nunits=4, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:42:69: note: op template: D.67676[0] = &s.x;
+src\nbody.cpp:42:69: note: 	stmt 0 D.67676[0] = &s.x;
+src\nbody.cpp:42:69: note: 	stmt 1 D.67676[1] = &s.y;
+src\nbody.cpp:42:69: note: 	stmt 2 D.67676[2] = &s.z;
+src\nbody.cpp:42:69: note: 	stmt 3 D.67676[3] = &s.m;
+src\nbody.cpp:42:69: note: 	stmt 4 D.67676[4] = &s.vx;
+src\nbody.cpp:42:69: note: 	stmt 5 D.67676[5] = &s.vy;
+src\nbody.cpp:42:69: note: 	stmt 6 D.67676[6] = &s.vz;
+src\nbody.cpp:42:69: note: 	stmt 7 D.67676[7] = &s.ax;
+src\nbody.cpp:42:69: note: 	children 00000193370353b8
+src\nbody.cpp:42:69: note: node (external) 00000193370353b8 (max_nunits=1, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:42:69: note: 	{ &s.x, &s.y, &s.z, &s.m, &s.vx, &s.vy, &s.vz, &s.ax }
+src\nbody.cpp:42:69: note: Cost model analysis: 
+src\nbody.cpp:42:69: note: Cost model analysis for part in loop 0:
+  Vector cost: 64
+  Scalar cost: 96
+src\nbody.cpp:42:69: note: Costing subgraph: 
+src\nbody.cpp:42:69: note: node 0000019337035458 (max_nunits=2, refcnt=1) vector(2) long long unsigned int
+src\nbody.cpp:42:69: note: op template: D.67676[8] = &s.ay;
+src\nbody.cpp:42:69: note: 	stmt 0 D.67676[8] = &s.ay;
+src\nbody.cpp:42:69: note: 	stmt 1 D.67676[9] = &s.az;
+src\nbody.cpp:42:69: note: 	children 00000193370354f8
+src\nbody.cpp:42:69: note: node (external) 00000193370354f8 (max_nunits=1, refcnt=1) vector(2) long long unsigned int
+src\nbody.cpp:42:69: note: 	{ &s.ay, &s.az }
+src\nbody.cpp:42:69: note: Cost model analysis: 
+src\nbody.cpp:42:69: note: Cost model analysis for part in loop 0:
+  Vector cost: 16
+  Scalar cost: 24
+src\nbody.cpp:42:69: note: Basic block will be vectorized using SLP
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: optimized: basic block part vectorized using 32 byte vectors
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: Vectorizing SLP tree:
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: node 0000019337034ff8 (max_nunits=4, refcnt=1) vector(4) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: op template: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 0 MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 1 MEM[(struct _Vector_impl_data *)&s + 8B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 2 MEM[(struct _Vector_impl_data *)&s + 8B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 3 MEM[(struct _Vector_impl_data *)&s + 32B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 4 MEM[(struct _Vector_impl_data *)&s + 32B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 5 MEM[(struct _Vector_impl_data *)&s + 32B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 6 MEM[(struct _Vector_impl_data *)&s + 56B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 7 MEM[(struct _Vector_impl_data *)&s + 56B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 8 MEM[(struct _Vector_impl_data *)&s + 56B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 9 MEM[(struct _Vector_impl_data *)&s + 80B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 10 MEM[(struct _Vector_impl_data *)&s + 80B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 11 MEM[(struct _Vector_impl_data *)&s + 80B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 12 MEM[(struct _Vector_impl_data *)&s + 104B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 13 MEM[(struct _Vector_impl_data *)&s + 104B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 14 MEM[(struct _Vector_impl_data *)&s + 104B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 15 MEM[(struct _Vector_impl_data *)&s + 128B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 16 MEM[(struct _Vector_impl_data *)&s + 128B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 17 MEM[(struct _Vector_impl_data *)&s + 128B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 18 MEM[(struct _Vector_impl_data *)&s + 152B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 19 MEM[(struct _Vector_impl_data *)&s + 152B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 20 MEM[(struct _Vector_impl_data *)&s + 152B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 21 MEM[(struct _Vector_impl_data *)&s + 176B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 22 MEM[(struct _Vector_impl_data *)&s + 176B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 23 MEM[(struct _Vector_impl_data *)&s + 176B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 24 MEM[(struct _Vector_impl_data *)&s + 200B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 25 MEM[(struct _Vector_impl_data *)&s + 200B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 26 MEM[(struct _Vector_impl_data *)&s + 200B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	stmt 27 MEM[(struct _Vector_impl_data *)&s + 224B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	children 0000019337035098
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: node (constant) 0000019337035098 (max_nunits=1, refcnt=1) vector(4) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: 	{ 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B }
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: ------>vectorizing SLP node starting from: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: transform store.
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: create vector_type-pointer variable to type: vector(4) long long unsigned int  vectorizing a pointer ref: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: created &MEM[(struct _Vector_impl_data *)&s + 8B]
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 8B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 40B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 72B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 104B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 136B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 168B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(4) long long unsigned int> [(double * *)&s + 200B] = { 0, 0, 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:4: note: vectorizing stmts using SLP.
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: optimized: basic block part vectorized using 16 byte vectors
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: Vectorizing SLP tree:
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: node 0000019337035138 (max_nunits=2, refcnt=1) vector(2) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: op template: MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	stmt 0 MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	stmt 1 MEM[(struct _Vector_impl_data *)&s + 224B]._M_end_of_storage = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	children 00000193370351d8
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: node (constant) 00000193370351d8 (max_nunits=1, refcnt=1) vector(2) long long unsigned int
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: 	{ 0B, 0B }
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: ------>vectorizing SLP node starting from: MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: transform store.
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: create vector_type-pointer variable to type: vector(2) long long unsigned int  vectorizing a pointer ref: MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: created &MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: add new stmt: MEM <vector(2) long long unsigned int> [(double * *)&s + 232B] = { 0, 0 };
+mingw64/include/c++/16.2.0/bits/stl_vector.h:106:16: note: vectorizing stmts using SLP.
+src\nbody.cpp:42:69: optimized: basic block part vectorized using 32 byte vectors
+src\nbody.cpp:42:69: note: Vectorizing SLP tree:
+src\nbody.cpp:42:69: note: node 0000019337035318 (max_nunits=4, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:42:69: note: op template: D.67676[0] = &s.x;
+src\nbody.cpp:42:69: note: 	stmt 0 D.67676[0] = &s.x;
+src\nbody.cpp:42:69: note: 	stmt 1 D.67676[1] = &s.y;
+src\nbody.cpp:42:69: note: 	stmt 2 D.67676[2] = &s.z;
+src\nbody.cpp:42:69: note: 	stmt 3 D.67676[3] = &s.m;
+src\nbody.cpp:42:69: note: 	stmt 4 D.67676[4] = &s.vx;
+src\nbody.cpp:42:69: note: 	stmt 5 D.67676[5] = &s.vy;
+src\nbody.cpp:42:69: note: 	stmt 6 D.67676[6] = &s.vz;
+src\nbody.cpp:42:69: note: 	stmt 7 D.67676[7] = &s.ax;
+src\nbody.cpp:42:69: note: 	children 00000193370353b8
+src\nbody.cpp:42:69: note: node (external) 00000193370353b8 (max_nunits=1, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:42:69: note: 	{ &s.x, &s.y, &s.z, &s.m, &s.vx, &s.vy, &s.vz, &s.ax }
+src\nbody.cpp:42:69: note: ------>vectorizing SLP node starting from: D.67676[0] = &s.x;
+src\nbody.cpp:42:69: note: transform store.
+src\nbody.cpp:42:69: note: create vector_type-pointer variable to type: vector(4) long long unsigned int  vectorizing a pointer ref: D.67676[0]
+src\nbody.cpp:42:69: note: created &D.67676[0]
+src\nbody.cpp:42:69: note: add new stmt: MEM <vector(4) long long unsigned int> [(struct vector * *)&D.67676] = _1474;
+src\nbody.cpp:42:69: note: add new stmt: MEM <vector(4) long long unsigned int> [(struct vector * *)&D.67676 + 32B] = _1495;
+src\nbody.cpp:42:69: note: vectorizing stmts using SLP.
+src\nbody.cpp:42:69: optimized: basic block part vectorized using 16 byte vectors
+src\nbody.cpp:42:69: note: Vectorizing SLP tree:
+src\nbody.cpp:42:69: note: node 0000019337035458 (max_nunits=2, refcnt=1) vector(2) long long unsigned int
+src\nbody.cpp:42:69: note: op template: D.67676[8] = &s.ay;
+src\nbody.cpp:42:69: note: 	stmt 0 D.67676[8] = &s.ay;
+src\nbody.cpp:42:69: note: 	stmt 1 D.67676[9] = &s.az;
+src\nbody.cpp:42:69: note: 	children 00000193370354f8
+src\nbody.cpp:42:69: note: node (external) 00000193370354f8 (max_nunits=1, refcnt=1) vector(2) long long unsigned int
+src\nbody.cpp:42:69: note: 	{ &s.ay, &s.az }
+src\nbody.cpp:42:69: note: ------>vectorizing SLP node starting from: D.67676[8] = &s.ay;
+src\nbody.cpp:42:69: note: transform store.
+src\nbody.cpp:42:69: note: create vector_type-pointer variable to type: vector(2) long long unsigned int  vectorizing a pointer ref: D.67676[8]
+src\nbody.cpp:42:69: note: created &D.67676[8]
+src\nbody.cpp:42:69: note: add new stmt: MEM <vector(2) long long unsigned int> [(struct vector * *)&D.67676 + 64B] = _626;
+src\nbody.cpp:42:69: note: vectorizing stmts using SLP.
+src\nbody.cpp:42:69: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:42:69: missed: splitting region at dominance boundary bb98
+mingw64/include/c++/16.2.0/bits/stl_construct.h:133:7: missed: statement clobbers memory: __builtin_memset (_806, 0, _784);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (prephitmp_1402, _774);
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Analysis failed with vector mode V4DI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** The result for vector mode V32QI would be the same
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Re-trying analysis with vector mode V16QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Analysis failed with vector mode V16QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Re-trying analysis with vector mode V8QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Analysis failed with vector mode V8QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Re-trying analysis with vector mode V4QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: note: ***** Analysis failed with vector mode V4QI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:121:13: missed: splitting region at dominance boundary bb82
+mingw64/include/c++/16.2.0/bits/stl_vector.h:1109:60: note: ***** Analysis failed with vector mode V4DI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:1109:60: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+mingw64/include/c++/16.2.0/bits/stl_vector.h:1109:60: missed: splitting region at dominance boundary bb100
+mingw64/include/c++/16.2.0/bits/stl_vector.h:1109:60: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:1109:60: missed: splitting region at control altering definition _840 = __acrt_iob_func (2);
+src\nbody.cpp:289:41: missed: statement clobbers memory: e0_160 = total_energy (&s, _10);
+src\nbody.cpp:289:41: missed: statement clobbers memory: e0_162 = total_energy (&s, _10);
+src\nbody.cpp:297:30: missed: not vectorized: statement can throw an exception: std::vector<double>::__ct_comp .isra (&oax, _756);
+src\nbody.cpp:297:38: missed: not vectorized: statement can throw an exception: std::vector<double>::__ct_comp .isra (&oay, _756);
+src\nbody.cpp:297:46: missed: not vectorized: statement can throw an exception: std::vector<double>::__ct_comp .isra (&oaz, _756);
+src\nbody.cpp:299:26: missed: statement clobbers memory: t_all = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:300:23: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:284:21: missed: not vectorized: statement can throw an exception: _840 = __acrt_iob_func (2);
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:245:5: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V16QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V16QI
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V8QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V8QI
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V4QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V4QI
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb116
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb114
+src\nbody.cpp:284:21: missed: not vectorized: statement can throw an exception: fprintf (_840, "kernel \'%s\' not available in this build\n", pretmp_1514);
+src\nbody.cpp:284:21: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:284:21: missed: splitting region at control altering definition _851 = __acrt_iob_func (2);
+src\nbody.cpp:277:44: missed: statement clobbers memory: forces_full (&s, _10);
+src\nbody.cpp:34:50: missed: statement clobbers memory: D.67051 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:305:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:34:50: missed: statement clobbers memory: D.67069 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:319:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:34:50: missed: statement clobbers memory: D.67069 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:319:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:277:44: missed: statement clobbers memory: forces_full (&s, _10);
+src\nbody.cpp:34:50: missed: statement clobbers memory: D.67078 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:324:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:34:50: missed: statement clobbers memory: D.67096 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:284:21: missed: not vectorized: statement can throw an exception: _851 = __acrt_iob_func (2);
+src\nbody.cpp:284:21: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:284:21: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:284:21: missed: splitting region at dominance boundary bb127
+src\nbody.cpp:284:21: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:284:21: missed: splitting region at dominance boundary bb118
+src\nbody.cpp:284:21: missed: not vectorized: statement can throw an exception: fprintf (_851, "kernel \'%s\' not available in this build\n", pretmp_820);
+src\nbody.cpp:284:21: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:284:21: missed: splitting region at dominance boundary bb131
+src\nbody.cpp:285:18: missed: statement clobbers memory: exit (2);
+src\nbody.cpp:285:18: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:285:18: missed: splitting region at control altering definition _886 = fopen (_439, "wb");
+src\nbody.cpp:34:50: missed: statement clobbers memory: D.67105 = std::chrono::_V2::steady_clock::now ();
+src\nbody.cpp:339:41: missed: statement clobbers memory: e1_194 = total_energy (&s, _10);
+src\nbody.cpp:227:25: missed: not vectorized: statement can throw an exception: _886 = fopen (_439, "wb");
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:245:5: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V16QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V16QI
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V8QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V8QI
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V4QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V4QI
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb138
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb150
+src\nbody.cpp:230:16: missed: not vectorized: statement can throw an exception: fwrite (&n, 4, 1, _886);
+src\nbody.cpp:232:20: missed: not vectorized: statement can throw an exception: fwrite (_901, 8, _756, _886);
+src\nbody.cpp:233:16: missed: not vectorized: statement can throw an exception: fclose (_886);
+src\nbody.cpp:231:79: note: ***** Analysis succeeded with vector mode V8SI
+src\nbody.cpp:231:79: note: SLPing BB part
+src\nbody.cpp:231:79: note: Costing subgraph: 
+src\nbody.cpp:231:79: note: node 0000019337035b38 (max_nunits=4, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:231:79: note: op template: D.67746[0] = &s.x;
+src\nbody.cpp:231:79: note: 	stmt 0 D.67746[0] = &s.x;
+src\nbody.cpp:231:79: note: 	stmt 1 D.67746[1] = &s.y;
+src\nbody.cpp:231:79: note: 	stmt 2 D.67746[2] = &s.z;
+src\nbody.cpp:231:79: note: 	stmt 3 D.67746[3] = &s.vx;
+src\nbody.cpp:231:79: note: 	stmt 4 D.67746[4] = &s.vy;
+src\nbody.cpp:231:79: note: 	stmt 5 D.67746[5] = &s.vz;
+src\nbody.cpp:231:79: note: 	stmt 6 D.67746[6] = &s.ax;
+src\nbody.cpp:231:79: note: 	stmt 7 D.67746[7] = &s.ay;
+src\nbody.cpp:231:79: note: 	children 0000019337034f58
+src\nbody.cpp:231:79: note: node (external) 0000019337034f58 (max_nunits=1, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:231:79: note: 	{ &s.x, &s.y, &s.z, &s.vx, &s.vy, &s.vz, &s.ax, &s.ay }
+src\nbody.cpp:231:79: note: Cost model analysis: 
+src\nbody.cpp:231:79: note: Cost model analysis for part in loop 0:
+  Vector cost: 64
+  Scalar cost: 96
+src\nbody.cpp:231:79: note: Basic block will be vectorized using SLP
+src\nbody.cpp:231:79: optimized: basic block part vectorized using 32 byte vectors
+src\nbody.cpp:231:79: note: Vectorizing SLP tree:
+src\nbody.cpp:231:79: note: node 0000019337035b38 (max_nunits=4, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:231:79: note: op template: D.67746[0] = &s.x;
+src\nbody.cpp:231:79: note: 	stmt 0 D.67746[0] = &s.x;
+src\nbody.cpp:231:79: note: 	stmt 1 D.67746[1] = &s.y;
+src\nbody.cpp:231:79: note: 	stmt 2 D.67746[2] = &s.z;
+src\nbody.cpp:231:79: note: 	stmt 3 D.67746[3] = &s.vx;
+src\nbody.cpp:231:79: note: 	stmt 4 D.67746[4] = &s.vy;
+src\nbody.cpp:231:79: note: 	stmt 5 D.67746[5] = &s.vz;
+src\nbody.cpp:231:79: note: 	stmt 6 D.67746[6] = &s.ax;
+src\nbody.cpp:231:79: note: 	stmt 7 D.67746[7] = &s.ay;
+src\nbody.cpp:231:79: note: 	children 0000019337034f58
+src\nbody.cpp:231:79: note: node (external) 0000019337034f58 (max_nunits=1, refcnt=1) vector(4) long long unsigned int
+src\nbody.cpp:231:79: note: 	{ &s.x, &s.y, &s.z, &s.vx, &s.vy, &s.vz, &s.ax, &s.ay }
+src\nbody.cpp:231:79: note: ------>vectorizing SLP node starting from: D.67746[0] = &s.x;
+src\nbody.cpp:231:79: note: transform store.
+src\nbody.cpp:231:79: note: create vector_type-pointer variable to type: vector(4) long long unsigned int  vectorizing a pointer ref: D.67746[0]
+src\nbody.cpp:231:79: note: created &D.67746[0]
+src\nbody.cpp:231:79: note: add new stmt: MEM <vector(4) long long unsigned int> [(const struct vector * *)&D.67746] = _1374;
+src\nbody.cpp:231:79: note: add new stmt: MEM <vector(4) long long unsigned int> [(const struct vector * *)&D.67746 + 32B] = _1220;
+src\nbody.cpp:231:79: note: vectorizing stmts using SLP.
+src\nbody.cpp:231:79: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:231:79: missed: splitting region at dominance boundary bb154
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V4DF
+src\nbody.cpp:245:5: note: ***** The result for vector mode V32QI would be the same
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V16QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V16QI
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V8QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V8QI
+src\nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V4QI
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode V4QI
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb139
+src\nbody.cpp:347:16: missed: not vectorized: statement can throw an exception: printf ("{\"variant\":\"%s\",\"kernel\":\"%s\",\"n\":%d,\"steps\":%d,\"threads\":%d,\"t_total\":%.6f,\"t_force\":%.6f,\"t_update\":%.6f,\"interactions\":%.0f,\"checksum\":%.17g", "auto", _331, n_854, steps_606, 1, _327, t_force_767, t_update_1157, interactions_200, checksum_1121);
+src\nbody.cpp:353:20: missed: not vectorized: statement can throw an exception: printf (",\"e0\":%.17g,\"e1\":%.17g,\"p0\":[%.6e,%.6e,%.6e],\"p1\":[%.6e,%.6e,%.6e]", e0_114, e1_156, p0$0_308, p0$1_151, p0$2_270, p1$0_799, p1$1_1212, p1$2_1110);
+src\nbody.cpp:355:16: missed: not vectorized: statement can throw an exception: printf ("}\n");
+src\nbody.cpp:355:16: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:355:16: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:355:16: missed: splitting region at control altering definition _209 = __acrt_iob_func (2);
+src\nbody.cpp:340:61: missed: not vectorized: statement can throw an exception: _209 = __acrt_iob_func (2);
+src\nbody.cpp:340:61: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:340:61: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:340:61: missed: splitting region at dominance boundary bb161
+src\nbody.cpp:340:61: missed: not vectorized: statement can throw an exception: fprintf (_209, "cannot write %s\n", _330);
+src\nbody.cpp:340:61: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:340:61: missed: splitting region at dominance boundary bb188
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oaz$D58277$_M_impl$D57593$_M_start_793, _343);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oay$D58277$_M_impl$D57593$_M_start_560, _339);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oax$D58277$_M_impl$D57593$_M_start_157, _335);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_301, _907);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_318, _911);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_201, _915);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1520, _919);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1519, _923);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1518, _927);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1512, _931);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1517, _935);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1516, _939);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1515, _943);
+src\nbody.cpp:37:8: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:37:8: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:37:8: missed: splitting region at dominance boundary bb152
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_949, _952);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_944, _947);
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode V4DI
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb140
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb199
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb203
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oaz$D58277$_M_impl$D57593$_M_start_793, _347);
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 33
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb204
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb208
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oay$D58277$_M_impl$D57593$_M_start_560, _351);
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 28
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb209
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb213
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oax$D58277$_M_impl$D57593$_M_start_157, _355);
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 23
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb79
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb214
+mingw64/include/c++/16.2.0/bits/stl_vector.h:2206:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+mingw64/include/c++/16.2.0/bits/stl_vector.h:2206:24: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/stl_vector.h:2206:24: missed: splitting region at dominance boundary bb17
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_957, _959);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_961, _963);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_965, _967);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_969, _971);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_973, _975);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_977, _979);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_981, _983);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_985, _987);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_989, _991);
+mingw64/include/c++/16.2.0/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_993, _995);
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 18
+src\nbody.cpp:37:8: note: ***** Analysis failed with vector mode V4DI
+src\nbody.cpp:37:8: note: ***** Skipping vector mode V32QI, which would repeat the analysis for V4DI
+src\nbody.cpp:37:8: missed: splitting region at dominance boundary bb196
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src\nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src\nbody.cpp:245:5: missed: splitting region at dominance boundary bb12
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&k);
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 14
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb4
+mingw64/include/c++/16.2.0/bits/basic_string.h:1191:25: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:1191:25: missed: splitting region at dominance boundary bb237
+mingw64/include/c++/16.2.0/bits/basic_string.h:735:28: missed: not vectorized: statement can throw an exception: std::__throw_logic_error ("basic_string: construction from null is not valid");
+mingw64/include/c++/16.2.0/bits/basic_string.h:735:28: note: ***** Analysis failed with vector mode VOID
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&out);
+src\nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 7
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&kernel);
+mingw64/include/c++/16.2.0/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID

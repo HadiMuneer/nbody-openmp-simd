@@ -1,0 +1,7 @@
+g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0
+common flags: -O3 -march=x86-64-v3 -ffp-contract=off -fno-math-errno -std=c++17 -static
+scalar: -fno-tree-vectorize -fno-tree-slp-vectorize -DNB_VARIANT="scalar"
+auto: -DNB_VARIANT="auto"
+simd: -fopenmp-simd -DNB_SIMD -DNB_VARIANT="simd"
+omp: -fopenmp -DNB_THREADS -DNB_VARIANT="omp" -fno-tree-vectorize -fno-tree-slp-vectorize
+omp_simd: -fopenmp -DNB_THREADS -DNB_SIMD -DNB_VARIANT="omp_simd"

@@ -1,0 +1,22 @@
+{
+ "hostname": "hadi_alshalabi",
+ "os": "Windows 10 (10.0.26300)",
+ "python": "3.11.9",
+ "logical_cpus": 16,
+ "cpu": "AMD Ryzen 7 6800HS with Radeon Graphics",
+ "physical_cores": 8,
+ "base_clock_mhz": 3201,
+ "l2_kb": 4096,
+ "l3_kb": 16384,
+ "ram_gb": 15.3,
+ "power_plan": "Power Scheme GUID: 27fa6203-3987-4dcc-918d-748559d549ec  (Performance)",
+ "on_ac_power": "True",
+ "compiler": "g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0"
+}
+76 configurations x (5 runs + 1 warm-up)
+round 1/5 done, 271 s so far
+round 2/5 done, 405 s so far
+round 3/5 done, 539 s so far
+round 4/5 done, 673 s so far
+round 5/5 done, 807 s so far
+saved results\hadi_alshalabi\bench.csv

@@ -1,0 +1,23 @@
+ARTI 503 - Group 5 - Stage 3: run the benchmark on a second computer
+=====================================================================
+
+Why: the Stage 3 handout asks for results on at least two CPU architectures.
+This kit runs the same programs on your computer. No compiler is needed.
+
+You need
+- Windows 10/11, 64-bit, CPU with AVX2 (Intel 4th gen Core or newer, AMD Ryzen or newer)
+- Python 3.9 or newer (python.org), with "Add python to PATH" ticked during install
+- About 20-30 minutes. Plug in the charger and close other programs while it runs.
+
+Steps
+1. Unzip the kit, for example to C:\nbody_kit
+2. Open the folder, click the address bar, type  cmd  and press Enter
+3. Type:   run_all.bat     and press Enter
+4. Wait until it says "FINISHED". Do not use the computer for heavy work meanwhile.
+5. Send back the folder  results\<your computer name>\  (zip it). It contains
+   correctness.json, bench.csv and machine.json (CPU name, cores, RAM, Windows version;
+   no personal files).
+
+Mac with Apple silicon (M1/M2/M3) or Linux: the .exe files do not run there.
+Ask the group to send you the source; build with:  python tools/build.py g++
+(on a Mac first install Homebrew GCC: brew install gcc, then use g++-14 or newer).
