@@ -1,0 +1,67 @@
+auto      n= 1024 steps=  0 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+simd      n= 1024 steps=  0 max_abs=7.55e-15 max_rel=7.67e-12 outside_tol=0
+omp       n= 1024 steps=  0 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+omp_simd  n= 1024 steps=  0 max_abs=7.55e-15 max_rel=7.67e-12 outside_tol=0
+auto      n= 1027 steps=  0 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+simd      n= 1027 steps=  0 max_abs=7.99e-15 max_rel=5.37e-13 outside_tol=0
+omp       n= 1027 steps=  0 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+omp_simd  n= 1027 steps=  0 max_abs=7.99e-15 max_rel=5.37e-13 outside_tol=0
+auto      n= 4096 steps=  0 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+simd      n= 4096 steps=  0 max_abs=1.42e-14 max_rel=8.03e-12 outside_tol=0
+omp       n= 4096 steps=  0 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+omp_simd  n= 4096 steps=  0 max_abs=1.42e-14 max_rel=8.03e-12 outside_tol=0
+auto      n= 1024 steps= 10 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+simd      n= 1024 steps= 10 max_abs=7.55e-15 max_rel=4.16e-11 outside_tol=0
+omp       n= 1024 steps= 10 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+omp_simd  n= 1024 steps= 10 max_abs=7.55e-15 max_rel=4.16e-11 outside_tol=0
+auto      n= 1027 steps=100 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+simd      n= 1027 steps=100 max_abs=4.15e-14 max_rel=4.41e-13 outside_tol=0
+omp       n= 1027 steps=100 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+omp_simd  n= 1027 steps=100 max_abs=4.15e-14 max_rel=4.41e-13 outside_tol=0
+auto      n= 4096 steps=100 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+simd      n= 4096 steps=100 max_abs=3.57e-14 max_rel=3.21e-12 outside_tol=0
+omp       n= 4096 steps=100 max_abs=0.00e+00 max_rel=0.00e+00 outside_tol=0
+omp_simd  n= 4096 steps=100 max_abs=3.57e-14 max_rel=3.21e-12 outside_tol=0
+omp       threads= 1 max_rel=0.00e+00 outside_tol=0
+omp       threads= 2 max_rel=0.00e+00 outside_tol=0
+omp       threads= 4 max_rel=0.00e+00 outside_tol=0
+omp       threads= 8 max_rel=0.00e+00 outside_tol=0
+omp       threads=16 max_rel=0.00e+00 outside_tol=0
+omp_simd  threads= 1 max_rel=3.98e-11 outside_tol=0
+omp_simd  threads= 2 max_rel=3.98e-11 outside_tol=0
+omp_simd  threads= 4 max_rel=3.98e-11 outside_tol=0
+omp_simd  threads= 8 max_rel=3.98e-11 outside_tol=0
+omp_simd  threads=16 max_rel=3.98e-11 outside_tol=0
+scalar    energy change=1.634e-08 momentum change=0.000e+00
+simd      energy change=1.634e-08 momentum change=0.000e+00
+omp_simd  energy change=1.634e-08 momentum change=0.000e+00
+dt=1.00e-03 pos err=1.310e-06 ratio=None
+dt=5.00e-04 pos err=3.235e-07 ratio=4.050685124682335
+dt=2.50e-04 pos err=7.701e-08 ratio=4.200799217642054
+sym-seq     t= 1 rep=1 max_rel=0.00e+00 outside_tol=0/6144
+sym-race    t= 1 rep=1 max_rel=0.00e+00 outside_tol=0/6144
+sym-race    t= 1 rep=2 max_rel=0.00e+00 outside_tol=0/6144
+sym-race    t= 1 rep=3 max_rel=0.00e+00 outside_tol=0/6144
+sym-race    t= 2 rep=1 max_rel=9.58e+00 outside_tol=5078/6144
+sym-race    t= 2 rep=2 max_rel=1.41e+01 outside_tol=5639/6144
+sym-race    t= 2 rep=3 max_rel=9.26e+01 outside_tol=5960/6144
+sym-race    t= 4 rep=1 max_rel=6.82e+01 outside_tol=6019/6144
+sym-race    t= 4 rep=2 max_rel=3.33e+01 outside_tol=5922/6144
+sym-race    t= 4 rep=3 max_rel=1.14e+02 outside_tol=6052/6144
+sym-race    t= 8 rep=1 max_rel=1.66e+02 outside_tol=6087/6144
+sym-race    t= 8 rep=2 max_rel=1.01e+02 outside_tol=6138/6144
+sym-race    t= 8 rep=3 max_rel=5.65e+01 outside_tol=6110/6144
+sym-race    t=16 rep=1 max_rel=1.06e+03 outside_tol=6125/6144
+sym-race    t=16 rep=2 max_rel=7.90e+01 outside_tol=6088/6144
+sym-race    t=16 rep=3 max_rel=1.21e+02 outside_tol=6100/6144
+sym-atomic  t= 1 rep=1 max_rel=0.00e+00 outside_tol=0/6144
+sym-atomic  t= 2 rep=1 max_rel=4.13e-13 outside_tol=0/6144
+sym-atomic  t= 4 rep=1 max_rel=3.81e-13 outside_tol=0/6144
+sym-atomic  t= 8 rep=1 max_rel=4.66e-13 outside_tol=0/6144
+sym-atomic  t=16 rep=1 max_rel=1.05e-12 outside_tol=0/6144
+sym-private t= 1 rep=1 max_rel=0.00e+00 outside_tol=0/6144
+sym-private t= 2 rep=1 max_rel=1.94e-12 outside_tol=0/6144
+sym-private t= 4 rep=1 max_rel=2.20e-13 outside_tol=0/6144
+sym-private t= 8 rep=1 max_rel=7.70e-13 outside_tol=0/6144
+sym-private t=16 rep=1 max_rel=1.32e-12 outside_tol=0/6144
+saved results/apple_m3_pro/correctness.json

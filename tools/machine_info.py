@@ -16,7 +16,7 @@ def _ps(cmd):
 
 def collect(build_dir=None):
     info = {
-        "hostname": platform.node(),
+        "hostname": os.environ.get("NBODY_HOST", platform.node()),
         "os": f"{platform.system()} {platform.release()} ({platform.version()})",
         "python": platform.python_version(),
         "logical_cpus": os.cpu_count(),
@@ -46,6 +46,33 @@ def collect(build_dir=None):
         info["power_plan"] = _ps("powercfg /getactivescheme")
         info["on_ac_power"] = _ps("(Get-CimInstance -Namespace root/wmi -ClassName BatteryStatus "
                                   "-ErrorAction SilentlyContinue).PowerOnline")
+    elif platform.system() == "Darwin":
+        def sysctl(key):
+            try:
+                return subprocess.run(["sysctl", "-n", key], capture_output=True, text=True).stdout.strip()
+            except Exception:
+                return ""
+        info["cpu"] = sysctl("machdep.cpu.brand_string")
+        info["architecture"] = platform.machine()
+        try:
+            info["physical_cores"] = int(sysctl("hw.physicalcpu"))
+            info["logical_cpus"] = int(sysctl("hw.logicalcpu"))
+            info["ram_gb"] = round(int(sysctl("hw.memsize")) / 2**30, 1)
+            info["l2_kb_perf_cluster"] = int(sysctl("hw.l2cachesize")) // 1024
+        except Exception:
+            pass
+        for lvl in (0, 1):   # performance / efficiency core clusters (Apple silicon)
+            n = sysctl(f"hw.perflevel{lvl}.physicalcpu")
+            name = sysctl(f"hw.perflevel{lvl}.name")
+            if n:
+                info[f"cores_{name.lower() or lvl}"] = int(n)
+        info["os"] = f"macOS {platform.mac_ver()[0]} ({platform.version().split(':')[0]})"
+        try:
+            b = subprocess.run(["pmset", "-g", "batt"], capture_output=True, text=True).stdout
+            info["on_ac_power"] = "AC Power" in b
+            info["power_plan"] = "macOS default (no 'Performance' plan available)"
+        except Exception:
+            pass
     else:
         try:
             txt = open("/proc/cpuinfo").read()

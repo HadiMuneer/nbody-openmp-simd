@@ -1,0 +1,16 @@
+Command: g++-16 -O3 -mcpu=native -ffp-contract=off -fno-math-errno -std=c++17 -DNB_VARIANT="auto" -fdump-tree-vect-details -c nbody.cpp   (Apple M3 Pro, arm64)
+Lines for the inner force loop (src/nbody.cpp:92 = for j loop):
+   9 nbody.cpp:92:27: note:   Detected reduction.
+   9 nbody.cpp:92:27: note:   SLP discovery of size 1 reduction group succeeded
+   3 nbody.cpp:92:27: note:   reduction path: sx_60 sx_71 
+   3 nbody.cpp:92:27: note:   reduction path: sy_61 sy_73 
+   3 nbody.cpp:92:27: note:   reduction path: sz_62 sz_75 
+   9 nbody.cpp:92:27: note:   reduction: detected reduction
+   3 nbody.cpp:92:27: note:   transform reduction.
+   9 nbody.cpp:92:27: note:   using an in-order (fold-left) reduction.
+   6 nbody.cpp:92:27: note:   vect_is_simple_use: operand _24 + sx_71, type of def: reduction
+   6 nbody.cpp:92:27: note:   vect_is_simple_use: operand _25 + sy_73, type of def: reduction
+   6 nbody.cpp:92:27: note:   vect_is_simple_use: operand _26 + sz_75, type of def: reduction
+  15 nbody.cpp:92:27: note:   vect_is_simple_use: operand sx_71 = PHI <sx_60(9), 0.0(4)>, type of def: reduction
+  15 nbody.cpp:92:27: note:   vect_is_simple_use: operand sy_73 = PHI <sy_61(9), 0.0(4)>, type of def: reduction
+  12 nbody.cpp:92:27: note:   vect_is_simple_use: operand sz_75 = PHI <sz_62(9), 0.0(4)>, type of def: reduction

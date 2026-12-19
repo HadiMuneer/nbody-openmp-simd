@@ -22,7 +22,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BUILD = os.path.join(ROOT, "build")
+BUILD = os.environ.get("NBODY_BUILD") or os.path.join(ROOT, "build")
 TMP = os.path.join(BUILD, "tmp")
 ATOL, RTOL = 1e-10, 1e-8
 
@@ -142,7 +142,7 @@ def main():
                 print(f"{k:11s} t={th:2d} rep={rep+1} max_rel={c['max_rel_err']:.2e} "
                       f"outside_tol={c['outside_tol']}/{c['values']}")
 
-    res = os.path.join(ROOT, "results", platform.node())
+    res = os.path.join(ROOT, "results", os.environ.get("NBODY_HOST", platform.node()))
     os.makedirs(res, exist_ok=True)
     with open(os.path.join(res, "correctness.json"), "w") as f:
         json.dump(out, f, indent=1)

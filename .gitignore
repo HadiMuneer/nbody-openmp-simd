@@ -2,3 +2,4 @@ build/tmp/
 *.o
 __pycache__/
 *.bin
+build_apple_m3/tmp/

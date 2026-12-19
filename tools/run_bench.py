@@ -22,7 +22,7 @@ import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BUILD = os.path.join(ROOT, "build")
+BUILD = os.environ.get("NBODY_BUILD") or os.path.join(ROOT, "build")
 sys.path.insert(0, HERE)
 import machine_info  # noqa: E402
 
@@ -33,9 +33,15 @@ def exe(name):
     return os.path.join(BUILD, f"nbody_{name}.exe" if os.name == "nt" else f"nbody_{name}")
 
 
-def configs(quick=False, max_threads=16):
+def configs(quick=False, max_threads=16, physical=None, perf_cores=None):
     sizes = [512, 1024, 1027, 2048, 4096, 8192]
-    threads = [t for t in (1, 2, 4, 8, 16, 32) if t <= max_threads]
+    threads = {t for t in (1, 2, 4, 8, 16, 32) if t <= max_threads}
+    threads |= {max_threads}              # always test "all logical CPUs"
+    if physical:
+        threads |= {physical}             # and "one thread per physical core"
+    if perf_cores:
+        threads |= {perf_cores}           # hybrid CPUs: "one thread per performance core"
+    threads = sorted(threads)
     if quick:
         sizes, threads = [512, 1024], [1, 2]
     cfg = []
@@ -63,10 +69,19 @@ def configs(quick=False, max_threads=16):
 def run_one(c):
     env = dict(os.environ)
     env["OMP_NUM_THREADS"] = str(c["threads"])
-    env.setdefault("OMP_PROC_BIND", "close")
-    env.setdefault("OMP_PLACES", "cores" if c["threads"] <= (os.cpu_count() or 1) // 2 else "threads")
+    if sys.platform == "darwin":
+        # macOS has no thread-affinity API; libgomp would only print a warning
+        env.pop("OMP_PROC_BIND", None)
+        env.pop("OMP_PLACES", None)
+        env["OMP_PROC_BIND"] = "unsupported"
+        env["OMP_PLACES"] = "unsupported"
+        run_env = {k: v for k, v in env.items() if k not in ("OMP_PROC_BIND", "OMP_PLACES")}
+    else:
+        env.setdefault("OMP_PROC_BIND", "close")
+        env.setdefault("OMP_PLACES", "cores" if c["threads"] <= (os.cpu_count() or 1) // 2 else "threads")
+        run_env = env
     args = [exe(c["version"]), "--n", str(c["n"]), "--steps", str(c["steps"]), "--kernel", c["kernel"]]
-    r = subprocess.run(args, capture_output=True, text=True, env=env)
+    r = subprocess.run(args, capture_output=True, text=True, env=run_env)
     if r.returncode != 0:
         raise RuntimeError(f"{c}: {r.stderr}")
     return json.loads(r.stdout.strip().splitlines()[-1]), env["OMP_PROC_BIND"], env["OMP_PLACES"]
@@ -79,13 +94,14 @@ def main():
     quick = "--quick" in sys.argv
     info = machine_info.collect(BUILD)
     max_t = int(info.get("logical_cpus") or os.cpu_count() or 16)
-    res = os.path.join(ROOT, "results", platform.node())
+    res = os.path.join(ROOT, "results", os.environ.get("NBODY_HOST", platform.node()))
     os.makedirs(res, exist_ok=True)
     with open(os.path.join(res, "machine.json"), "w") as f:
         json.dump(info, f, indent=1)
     print(json.dumps(info, indent=1))
 
-    cfg = configs(quick, max_t)
+    cfg = configs(quick, max_t, int(info.get("physical_cores") or 0) or None,
+                   int(info.get("cores_performance") or 0) or None)
     print(f"{len(cfg)} configurations x ({reps} runs + 1 warm-up)")
     t_start = time.time()
     for c in cfg:                      # warm-up round

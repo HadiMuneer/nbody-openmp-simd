@@ -13,16 +13,28 @@ versions, so the arithmetic is the same:
 The compiler's vectorization report for every version is saved in build/reports/.
 """
 import os
+import platform
 import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SRC = os.path.join(ROOT, "src", "nbody.cpp")
-OUT = os.path.join(ROOT, "build")
+OUT = os.environ.get("NBODY_BUILD") or os.path.join(ROOT, "build")
 REP = os.path.join(OUT, "reports")
 
-COMMON = ["-O3", "-march=x86-64-v3", "-ffp-contract=off", "-fno-math-errno", "-std=c++17", "-static"]
+IS_X86 = platform.machine().lower() in ("x86_64", "amd64")
+if IS_X86:
+    # x86-64: AVX2 + FMA target, static link (runs on any 64-bit Windows PC with AVX2)
+    ARCH = ["-march=x86-64-v3"]
+    STATIC = ["-static"]
+else:
+    # Arm (e.g. Apple silicon): tune for the CPU that builds the program (NEON, 128-bit);
+    # macOS cannot link fully static executables
+    ARCH = ["-mcpu=native"]
+    STATIC = []
+COMMON = ["-O3", *ARCH, "-ffp-contract=off", "-fno-math-errno", "-std=c++17", *STATIC]
+EXT = ".exe" if os.name == "nt" else ""
 NOVEC = ["-fno-tree-vectorize", "-fno-tree-slp-vectorize"]
 
 VERSIONS = {
@@ -46,7 +58,7 @@ def main():
         for name, extra in VERSIONS.items():
             f.write(f"{name}: {' '.join(extra)}\n")
     for name, extra in VERSIONS.items():
-        exe = os.path.join(OUT, f"nbody_{name}.exe")
+        exe = os.path.join(OUT, f"nbody_{name}{EXT}")
         rep = os.path.join(REP, f"vec_{name}.txt")
         cmd = [cxx, *COMMON, *extra, f"-fopt-info-vec-all={rep}", SRC, "-o", exe]
         print("building", name)

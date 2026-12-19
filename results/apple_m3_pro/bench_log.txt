@@ -1,0 +1,23 @@
+{
+ "hostname": "apple_m3_pro",
+ "os": "macOS 26.4 (Darwin Kernel Version 25.4.0)",
+ "python": "3.14.6",
+ "logical_cpus": 12,
+ "cpu": "Apple M3 Pro",
+ "architecture": "arm64",
+ "physical_cores": 12,
+ "ram_gb": 18.0,
+ "l2_kb_perf_cluster": 4096,
+ "cores_performance": 6,
+ "cores_efficiency": 6,
+ "on_ac_power": true,
+ "power_plan": "macOS default (no 'Performance' plan available)",
+ "compiler": "g++-16 (Homebrew GCC 16.1.0) 16.1.0"
+}
+87 configurations x (5 runs + 1 warm-up)
+round 1/5 done, 180 s so far
+round 2/5 done, 270 s so far
+round 3/5 done, 361 s so far
+round 4/5 done, 452 s so far
+round 5/5 done, 542 s so far
+saved results/apple_m3_pro/bench.csv

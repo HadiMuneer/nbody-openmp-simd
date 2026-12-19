@@ -1,0 +1,233 @@
+[
+ {
+  "kernel": "full",
+  "version": "omp",
+  "threads": 1,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.076529,
+  "min": 0.075498,
+  "max": 0.077646,
+  "runs": 7
+ },
+ {
+  "kernel": "full",
+  "version": "scalar",
+  "threads": 1,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.076508,
+  "min": 0.075589,
+  "max": 0.077025,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-atomic",
+  "version": "omp",
+  "threads": 1,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.137733,
+  "min": 0.137042,
+  "max": 0.139848,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-atomic",
+  "version": "omp",
+  "threads": 2,
+  "n": 2056,
+  "steps": 10,
+  "median": 1.041583,
+  "min": 1.009656,
+  "max": 1.122593,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-atomic",
+  "version": "omp",
+  "threads": 4,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.511688,
+  "min": 0.416783,
+  "max": 0.574738,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-atomic",
+  "version": "omp",
+  "threads": 6,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.280737,
+  "min": 0.209572,
+  "max": 0.336465,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-atomic",
+  "version": "omp",
+  "threads": 8,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.267422,
+  "min": 0.240803,
+  "max": 0.289838,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-atomic",
+  "version": "omp",
+  "threads": 12,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.23858,
+  "min": 0.225297,
+  "max": 0.263414,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-private",
+  "version": "omp",
+  "threads": 1,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.077178,
+  "min": 0.075905,
+  "max": 0.077497,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-private",
+  "version": "omp",
+  "threads": 2,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.038934,
+  "min": 0.038478,
+  "max": 0.039229,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-private",
+  "version": "omp",
+  "threads": 4,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.02078,
+  "min": 0.020667,
+  "max": 0.020978,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-private",
+  "version": "omp",
+  "threads": 6,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.014957,
+  "min": 0.014843,
+  "max": 0.015115,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-private",
+  "version": "omp",
+  "threads": 8,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.018797,
+  "min": 0.018586,
+  "max": 0.020195,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-private",
+  "version": "omp",
+  "threads": 12,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.015236,
+  "min": 0.014934,
+  "max": 0.015974,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-race",
+  "version": "omp",
+  "threads": 1,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.079712,
+  "min": 0.078937,
+  "max": 0.081157,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-race",
+  "version": "omp",
+  "threads": 2,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.065034,
+  "min": 0.054475,
+  "max": 0.072193,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-race",
+  "version": "omp",
+  "threads": 4,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.035939,
+  "min": 0.032309,
+  "max": 0.042084,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-race",
+  "version": "omp",
+  "threads": 6,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.027809,
+  "min": 0.025182,
+  "max": 0.034288,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-race",
+  "version": "omp",
+  "threads": 8,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.031052,
+  "min": 0.02938,
+  "max": 0.032779,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-race",
+  "version": "omp",
+  "threads": 12,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.028347,
+  "min": 0.027603,
+  "max": 0.028958,
+  "runs": 7
+ },
+ {
+  "kernel": "sym-seq",
+  "version": "omp",
+  "threads": 1,
+  "n": 2056,
+  "steps": 10,
+  "median": 0.07919,
+  "min": 0.078732,
+  "max": 0.081452,
+  "runs": 7
+ }
+]

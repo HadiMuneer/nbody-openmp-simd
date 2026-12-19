@@ -58,3 +58,19 @@ time and a checksum.
 ## Note
 
 `sym-race` is wrong on purpose (data race). It is only used to show the race condition.
+
+## Second computer: Apple silicon (Arm64) Mac
+
+The `.exe` files are for x86-64 Windows only. On a Mac with Apple silicon, build the same source with
+Homebrew GCC (`brew install gcc`) into a separate build folder and name the results folder:
+
+```
+export NBODY_BUILD=$PWD/build_apple_m3 NBODY_HOST=apple_m3_pro
+python3 tools/build.py g++-16        # uses -mcpu=native (NEON) and no -static on non-x86 CPUs
+python3 tools/check.py
+python3 tools/run_bench.py           # about 10 minutes; macOS has no thread pinning
+python3 tools/sym_extra.py --n 2056 --reps 7   # control run for the symmetric kernels
+python3 tools/summarize.py
+```
+
+`NBODY_BUILD` (build folder) and `NBODY_HOST` (name of `results/<name>/`) are optional on every platform.

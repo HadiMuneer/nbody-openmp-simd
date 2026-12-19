@@ -1,0 +1,16 @@
+{
+ "hostname": "apple_m3_pro",
+ "os": "macOS 26.4 (Darwin Kernel Version 25.4.0)",
+ "python": "3.14.6",
+ "logical_cpus": 12,
+ "cpu": "Apple M3 Pro",
+ "architecture": "arm64",
+ "physical_cores": 12,
+ "ram_gb": 18.0,
+ "l2_kb_perf_cluster": 4096,
+ "cores_performance": 6,
+ "cores_efficiency": 6,
+ "on_ac_power": true,
+ "power_plan": "macOS default (no 'Performance' plan available)",
+ "compiler": "g++-16 (Homebrew GCC 16.1.0) 16.1.0"
+}

@@ -1,0 +1,427 @@
+src/nbody.cpp:213:31: missed: couldn't vectorize loop
+src/nbody.cpp:213:31: missed: not vectorized: inner-loop count not invariant.
+src/nbody.cpp:213:31: optimized: loop vectorized using 16 byte vectors and unroll factor 2
+src/nbody.cpp:210:23: optimized: loop vectorized using 16 byte vectors and unroll factor 2
+src/nbody.cpp:208:15: note: vectorized 2 loops in function.
+src/nbody.cpp:208:15: note: ***** Analysis failed with vector mode V4SI
+src/nbody.cpp:208:15: note: ***** The result for vector mode V16QI would be the same
+src/nbody.cpp:208:15: note: ***** The result for vector mode V8QI would be the same
+src/nbody.cpp:208:15: note: ***** The result for vector mode V4HI would be the same
+src/nbody.cpp:208:15: note: ***** Re-trying analysis with vector mode V2SI
+src/nbody.cpp:208:15: note: ***** Analysis failed with vector mode V2SI
+src/nbody.cpp:86:23: missed: couldn't vectorize loop
+src/nbody.cpp:87:22: missed: runtime alias check not supported for outer loop.
+src/nbody.cpp:92:27: optimized: loop vectorized using 16 byte vectors and unroll factor 2
+src/nbody.cpp:74:13: note: vectorized 1 loops in function.
+src/nbody.cpp:105:1: note: ***** Analysis failed with vector mode V4SI
+src/nbody.cpp:105:1: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V4SI
+src/nbody.cpp:239:17: missed: statement clobbers memory: __builtin_fwrite ("usage: nbody [--n N] [--steps S] [--dt DT] [--eps EPS] [--seed SEED]\n             [--threads T] [--kernel full|sym-seq|sym-race|sym-atomic|sym-private]\n             [--out state.bin] [--energy]\n", 1, 194, __stderrp.29_1);
+src/nbody.cpp:253:83: missed: statement clobbers memory: exit (2);
+src/nbody.cpp:253:83: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:253:83: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:576:7: note: vectorized 0 loops in function.
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:162:68: missed: statement clobbers memory: _25 = operator new (_24);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_algobase.h:923:11: missed: statement clobbers memory: __builtin_memset (__first_26, 0, _23);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:2206:24: missed: statement clobbers memory: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:2206:24: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:2206:24: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+src/nbody.cpp:343:23: optimized: loop vectorized using 16 byte vectors and unroll factor 2
+src/nbody.cpp:231:79: missed: couldn't vectorize loop
+src/nbody.cpp:231:79: missed: not vectorized: Infinite loop detected.
+src/nbody.cpp:221:23: missed: couldn't vectorize loop
+src/nbody.cpp:221:23: missed: Loop costings may not be worthwhile.
+src/nbody.cpp:304:29: missed: couldn't vectorize loop
+src/nbody.cpp:304:29: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+src/nbody.cpp:328:27: missed: couldn't vectorize loop
+src/nbody.cpp:328:27: missed: number of versioning for alias run-time tests exceeds 15 (--param vect-max-version-for-alias-checks)
+src/nbody.cpp:310:27: missed: couldn't vectorize loop
+src/nbody.cpp:310:27: missed: number of versioning for alias run-time tests exceeds 15 (--param vect-max-version-for-alias-checks)
+src/nbody.cpp:221:23: missed: couldn't vectorize loop
+src/nbody.cpp:221:23: missed: Loop costings may not be worthwhile.
+src/nbody.cpp:61:23: missed: couldn't vectorize loop
+src/nbody.cpp:61:23: missed: number of versioning for alias run-time tests exceeds 15 (--param vect-max-version-for-alias-checks)
+src/nbody.cpp:42:69: missed: couldn't vectorize loop
+src/nbody.cpp:42:69: missed: not vectorized: Infinite loop detected.
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:426:2: missed: couldn't vectorize loop
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:426:2: missed: not vectorized: Infinite loop detected.
+src/nbody.cpp:245:5: note: vectorized 1 loops in function.
+src/nbody.cpp:245:5: missed: splitting region at control altering definition _485 = std::__cxx11::basic_string<char>::_M_create (&k, &__dnew, 0);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:432:49: missed: statement clobbers memory: __builtin_memcpy (&kernel.D.40855._M_local_buf, "full", 4);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:396:25: missed: statement clobbers memory: _481 = __builtin_strlen (_5);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.tcc:235:13: missed: not vectorized: statement can throw an exception: _485 = std::__cxx11::basic_string<char>::_M_create (&k, &__dnew, 0);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.tcc:235:13: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.tcc:235:13: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.tcc:235:13: missed: splitting region at dominance boundary bb11
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:265:31: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:265:31: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:265:31: missed: splitting region at dominance boundary bb234
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:432:49: missed: statement clobbers memory: __builtin_memcpy (_1039, _5, _481);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:396:25: missed: statement clobbers memory: _605 = __builtin_strlen (_603);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:1871:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::_M_replace (&kernel, 0, __sz_604, _603, _605);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:386:25: missed: statement clobbers memory: _556 = __builtin_memcmp (_588, "--threads", __dnew.21_489);
+src/nbody.cpp:259:55: missed: statement clobbers memory: atoi (_587);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:386:25: missed: statement clobbers memory: _559 = __builtin_memcmp (_768, "--seed", 6);
+src/nbody.cpp:258:53: missed: statement clobbers memory: seed_279 = strtoull (_571, 0B, 10);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:386:25: missed: statement clobbers memory: _543 = __builtin_memcmp (_492, "--eps", 5);
+src/nbody.cpp:257:47: missed: statement clobbers memory: eps_283 = atof (_555);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:386:25: missed: statement clobbers memory: _610 = __builtin_memcmp (_904, "--out", 5);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:396:25: missed: statement clobbers memory: _624 = __builtin_strlen (_622);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:1871:19: missed: not vectorized: statement can throw an exception: std::__cxx11::basic_string<char>::_M_replace (&out, 0, __sz_623, _622, _624);
+src/nbody.cpp:256:45: missed: statement clobbers memory: dt_287 = atof (_539);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:386:25: missed: statement clobbers memory: _511 = __builtin_memcmp (_445, "--steps", 7);
+src/nbody.cpp:255:51: missed: statement clobbers memory: steps_291 = atoi (_523);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/char_traits.h:386:25: missed: statement clobbers memory: _495 = __builtin_memcmp (_616, "--n", 3);
+src/nbody.cpp:254:38: missed: statement clobbers memory: n_295 = atoi (_507);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_995, _634);
+src/nbody.cpp:251:23: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:251:23: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+src/nbody.cpp:251:23: missed: splitting region at dominance boundary bb10
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode V16QI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V16QI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb7
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode V16QI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V16QI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb55
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb51
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:233:26: missed: splitting region at dominance boundary bb45
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb41
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb36
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb62
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb58
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb28
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb22
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb64
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb71
+src/nbody.cpp:239:17: missed: not vectorized: statement can throw an exception: __builtin_fwrite ("usage: nbody [--n N] [--steps S] [--dt DT] [--eps EPS] [--seed SEED]\n             [--threads T] [--kernel full|sym-seq|sym-race|sym-atomic|sym-private]\n             [--out state.bin] [--energy]\n", 1, 194, __stderrp.29_299);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&k);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: missed: splitting region at control altering definition _805 = operator new (_783);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_algobase.h:923:11: missed: statement clobbers memory: __builtin_memset (prephitmp_1398, 0, _783);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_algobase.h:923:11: missed: statement clobbers memory: __builtin_memset (prephitmp_1398, 0, _1486);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_construct.h:133:7: missed: statement clobbers memory: __builtin_memset (prephitmp_1396, 0, _1483);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:162:68: missed: not vectorized: statement can throw an exception: _805 = operator new (_783);
+src/nbody.cpp:42:69: note: ***** Analysis succeeded with vector mode V2DI
+src/nbody.cpp:42:69: note: SLPing BB part
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: Costing subgraph: 
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: node 0x87b470008 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: op template: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 0 MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 1 MEM[(struct _Vector_impl_data *)&s + 8B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 2 MEM[(struct _Vector_impl_data *)&s + 8B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 3 MEM[(struct _Vector_impl_data *)&s + 32B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 4 MEM[(struct _Vector_impl_data *)&s + 32B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 5 MEM[(struct _Vector_impl_data *)&s + 32B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 6 MEM[(struct _Vector_impl_data *)&s + 56B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 7 MEM[(struct _Vector_impl_data *)&s + 56B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 8 MEM[(struct _Vector_impl_data *)&s + 56B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 9 MEM[(struct _Vector_impl_data *)&s + 80B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 10 MEM[(struct _Vector_impl_data *)&s + 80B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 11 MEM[(struct _Vector_impl_data *)&s + 80B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 12 MEM[(struct _Vector_impl_data *)&s + 104B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 13 MEM[(struct _Vector_impl_data *)&s + 104B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 14 MEM[(struct _Vector_impl_data *)&s + 104B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 15 MEM[(struct _Vector_impl_data *)&s + 128B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 16 MEM[(struct _Vector_impl_data *)&s + 128B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 17 MEM[(struct _Vector_impl_data *)&s + 128B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 18 MEM[(struct _Vector_impl_data *)&s + 152B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 19 MEM[(struct _Vector_impl_data *)&s + 152B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 20 MEM[(struct _Vector_impl_data *)&s + 152B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 21 MEM[(struct _Vector_impl_data *)&s + 176B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 22 MEM[(struct _Vector_impl_data *)&s + 176B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 23 MEM[(struct _Vector_impl_data *)&s + 176B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 24 MEM[(struct _Vector_impl_data *)&s + 200B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 25 MEM[(struct _Vector_impl_data *)&s + 200B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 26 MEM[(struct _Vector_impl_data *)&s + 200B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 27 MEM[(struct _Vector_impl_data *)&s + 224B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 28 MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 29 MEM[(struct _Vector_impl_data *)&s + 224B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	children 0x87b4700b0
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: node (constant) 0x87b4700b0 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	{ 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B }
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: Cost model analysis: 
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: Cost model analysis for part in loop 0:
+  Vector cost: 16
+  Scalar cost: 30
+src/nbody.cpp:42:69: note: Costing subgraph: 
+src/nbody.cpp:42:69: note: node 0x87b470158 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+src/nbody.cpp:42:69: note: op template: D.65790[0] = &s.x;
+src/nbody.cpp:42:69: note: 	stmt 0 D.65790[0] = &s.x;
+src/nbody.cpp:42:69: note: 	stmt 1 D.65790[1] = &s.y;
+src/nbody.cpp:42:69: note: 	stmt 2 D.65790[2] = &s.z;
+src/nbody.cpp:42:69: note: 	stmt 3 D.65790[3] = &s.m;
+src/nbody.cpp:42:69: note: 	stmt 4 D.65790[4] = &s.vx;
+src/nbody.cpp:42:69: note: 	stmt 5 D.65790[5] = &s.vy;
+src/nbody.cpp:42:69: note: 	stmt 6 D.65790[6] = &s.vz;
+src/nbody.cpp:42:69: note: 	stmt 7 D.65790[7] = &s.ax;
+src/nbody.cpp:42:69: note: 	stmt 8 D.65790[8] = &s.ay;
+src/nbody.cpp:42:69: note: 	stmt 9 D.65790[9] = &s.az;
+src/nbody.cpp:42:69: note: 	children 0x87b470200
+src/nbody.cpp:42:69: note: node (external) 0x87b470200 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+src/nbody.cpp:42:69: note: 	{ &s.x, &s.y, &s.z, &s.m, &s.vx, &s.vy, &s.vz, &s.ax, &s.ay, &s.az }
+src/nbody.cpp:42:69: note: Cost model analysis: 
+src/nbody.cpp:42:69: note: Cost model analysis for part in loop 0:
+  Vector cost: 30
+  Scalar cost: 10
+src/nbody.cpp:42:69: missed: not vectorized: vectorization is not profitable.
+src/nbody.cpp:42:69: note: Basic block will be vectorized using SLP
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: optimized: basic block part vectorized using 16 byte vectors
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: Vectorizing SLP tree:
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: node 0x87b470008 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: op template: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 0 MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 1 MEM[(struct _Vector_impl_data *)&s + 8B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 2 MEM[(struct _Vector_impl_data *)&s + 8B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 3 MEM[(struct _Vector_impl_data *)&s + 32B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 4 MEM[(struct _Vector_impl_data *)&s + 32B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 5 MEM[(struct _Vector_impl_data *)&s + 32B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 6 MEM[(struct _Vector_impl_data *)&s + 56B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 7 MEM[(struct _Vector_impl_data *)&s + 56B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 8 MEM[(struct _Vector_impl_data *)&s + 56B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 9 MEM[(struct _Vector_impl_data *)&s + 80B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 10 MEM[(struct _Vector_impl_data *)&s + 80B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 11 MEM[(struct _Vector_impl_data *)&s + 80B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 12 MEM[(struct _Vector_impl_data *)&s + 104B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 13 MEM[(struct _Vector_impl_data *)&s + 104B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 14 MEM[(struct _Vector_impl_data *)&s + 104B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 15 MEM[(struct _Vector_impl_data *)&s + 128B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 16 MEM[(struct _Vector_impl_data *)&s + 128B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 17 MEM[(struct _Vector_impl_data *)&s + 128B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 18 MEM[(struct _Vector_impl_data *)&s + 152B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 19 MEM[(struct _Vector_impl_data *)&s + 152B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 20 MEM[(struct _Vector_impl_data *)&s + 152B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 21 MEM[(struct _Vector_impl_data *)&s + 176B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 22 MEM[(struct _Vector_impl_data *)&s + 176B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 23 MEM[(struct _Vector_impl_data *)&s + 176B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 24 MEM[(struct _Vector_impl_data *)&s + 200B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 25 MEM[(struct _Vector_impl_data *)&s + 200B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 26 MEM[(struct _Vector_impl_data *)&s + 200B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 27 MEM[(struct _Vector_impl_data *)&s + 224B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 28 MEM[(struct _Vector_impl_data *)&s + 224B]._M_finish = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	stmt 29 MEM[(struct _Vector_impl_data *)&s + 224B]._M_end_of_storage = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	children 0x87b4700b0
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: node (constant) 0x87b4700b0 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: 	{ 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B, 0B }
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: ------>vectorizing SLP node starting from: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start = 0B;
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: transform store.
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: create vector_type-pointer variable to type: vector(2) long unsigned int  vectorizing a pointer ref: MEM[(struct _Vector_impl_data *)&s + 8B]._M_start
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: created &MEM[(struct _Vector_impl_data *)&s + 8B]
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 8B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 24B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 40B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 56B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 72B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 88B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 104B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 120B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 136B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 152B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 168B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 184B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 200B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 216B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: add new stmt: MEM <vector(2) long unsigned int> [(double * *)&s + 232B] = { 0, 0 };
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:106:4: note: vectorizing stmts using SLP.
+src/nbody.cpp:42:69: note: ***** The result for vector mode V16QI would be the same
+src/nbody.cpp:42:69: note: ***** The result for vector mode V8QI would be the same
+src/nbody.cpp:42:69: note: ***** The result for vector mode V4HI would be the same
+src/nbody.cpp:42:69: missed: splitting region at dominance boundary bb96
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_construct.h:133:7: missed: statement clobbers memory: __builtin_memset (_805, 0, _783);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (prephitmp_1398, _773);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:121:13: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:121:13: note: ***** The result for vector mode V16QI would be the same
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:121:13: note: ***** The result for vector mode V8QI would be the same
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:121:13: note: ***** The result for vector mode V4HI would be the same
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:121:13: note: ***** The result for vector mode V2SI would be the same
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:121:13: missed: splitting region at dominance boundary bb80
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:1109:60: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:1109:60: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:1109:60: missed: splitting region at dominance boundary bb98
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:1109:60: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:1109:60: missed: splitting region at control altering definition _885 = fopen (_439, "wb");
+src/nbody.cpp:289:41: missed: statement clobbers memory: e0_161 = total_energy (&s, _10);
+src/nbody.cpp:289:41: missed: statement clobbers memory: e0_163 = total_energy (&s, _10);
+src/nbody.cpp:297:30: missed: not vectorized: statement can throw an exception: std::vector<double>::__ct_comp .isra (&oax, _755);
+src/nbody.cpp:297:38: missed: not vectorized: statement can throw an exception: std::vector<double>::__ct_comp .isra (&oay, _755);
+src/nbody.cpp:297:46: missed: not vectorized: statement can throw an exception: std::vector<double>::__ct_comp .isra (&oaz, _755);
+src/nbody.cpp:299:26: missed: statement clobbers memory: t_all = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:300:23: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:284:21: missed: not vectorized: statement can throw an exception: fprintf (__stderrp.43_838, "kernel \'%s\' not available in this build\n", pretmp_1510);
+src/nbody.cpp:277:44: missed: statement clobbers memory: forces_full (&s, _10);
+src/nbody.cpp:34:50: missed: statement clobbers memory: D.65262 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:305:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:34:50: missed: statement clobbers memory: D.65280 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:319:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:34:50: missed: statement clobbers memory: D.65280 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:319:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:277:44: missed: statement clobbers memory: forces_full (&s, _10);
+src/nbody.cpp:34:50: missed: statement clobbers memory: D.65289 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:324:22: missed: statement clobbers memory: t0 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:34:50: missed: statement clobbers memory: D.65307 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:284:21: missed: not vectorized: statement can throw an exception: fprintf (__stderrp.43_849, "kernel \'%s\' not available in this build\n", pretmp_819);
+src/nbody.cpp:285:18: missed: statement clobbers memory: exit (2);
+src/nbody.cpp:34:50: missed: statement clobbers memory: D.65316 = std::chrono::_V2::steady_clock::now ();
+src/nbody.cpp:339:41: missed: statement clobbers memory: e1_195 = total_energy (&s, _10);
+src/nbody.cpp:227:25: missed: not vectorized: statement can throw an exception: _885 = fopen (_439, "wb");
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:245:5: note: ***** The result for vector mode V16QI would be the same
+src/nbody.cpp:245:5: note: ***** The result for vector mode V8QI would be the same
+src/nbody.cpp:245:5: note: ***** The result for vector mode V4HI would be the same
+src/nbody.cpp:245:5: note: ***** Re-trying analysis with vector mode V2SI
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode V2SI
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb132
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb144
+src/nbody.cpp:230:16: missed: not vectorized: statement can throw an exception: fwrite (&n, 4, 1, _885);
+src/nbody.cpp:232:20: missed: not vectorized: statement can throw an exception: fwrite (_898, 8, _755, _885);
+src/nbody.cpp:233:16: missed: not vectorized: statement can throw an exception: fclose (_885);
+src/nbody.cpp:231:79: note: ***** Analysis succeeded with vector mode V4SI
+src/nbody.cpp:231:79: note: SLPing BB part
+src/nbody.cpp:231:79: note: Costing subgraph: 
+src/nbody.cpp:231:79: note: node 0x87b470a88 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+src/nbody.cpp:231:79: note: op template: D.65860[0] = &s.x;
+src/nbody.cpp:231:79: note: 	stmt 0 D.65860[0] = &s.x;
+src/nbody.cpp:231:79: note: 	stmt 1 D.65860[1] = &s.y;
+src/nbody.cpp:231:79: note: 	stmt 2 D.65860[2] = &s.z;
+src/nbody.cpp:231:79: note: 	stmt 3 D.65860[3] = &s.vx;
+src/nbody.cpp:231:79: note: 	stmt 4 D.65860[4] = &s.vy;
+src/nbody.cpp:231:79: note: 	stmt 5 D.65860[5] = &s.vz;
+src/nbody.cpp:231:79: note: 	stmt 6 D.65860[6] = &s.ax;
+src/nbody.cpp:231:79: note: 	stmt 7 D.65860[7] = &s.ay;
+src/nbody.cpp:231:79: note: 	children 0x87b4707e8
+src/nbody.cpp:231:79: note: node (external) 0x87b4707e8 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+src/nbody.cpp:231:79: note: 	{ &s.x, &s.y, &s.z, &s.vx, &s.vy, &s.vz, &s.ax, &s.ay }
+src/nbody.cpp:231:79: note: Cost model analysis: 
+src/nbody.cpp:231:79: note: Cost model analysis for part in loop 0:
+  Vector cost: 24
+  Scalar cost: 8
+src/nbody.cpp:231:79: missed: not vectorized: vectorization is not profitable.
+src/nbody.cpp:231:79: note: ***** The result for vector mode V16QI would be the same
+src/nbody.cpp:231:79: note: ***** The result for vector mode V8QI would be the same
+src/nbody.cpp:231:79: note: ***** The result for vector mode V4HI would be the same
+src/nbody.cpp:231:79: note: ***** Re-trying analysis with vector mode V2SI
+src/nbody.cpp:231:79: note: ***** Analysis succeeded with vector mode V2SI
+src/nbody.cpp:231:79: note: SLPing BB part
+src/nbody.cpp:231:79: note: Costing subgraph: 
+src/nbody.cpp:231:79: note: node 0x87b4707e8 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+src/nbody.cpp:231:79: note: op template: D.65860[0] = &s.x;
+src/nbody.cpp:231:79: note: 	stmt 0 D.65860[0] = &s.x;
+src/nbody.cpp:231:79: note: 	stmt 1 D.65860[1] = &s.y;
+src/nbody.cpp:231:79: note: 	stmt 2 D.65860[2] = &s.z;
+src/nbody.cpp:231:79: note: 	stmt 3 D.65860[3] = &s.vx;
+src/nbody.cpp:231:79: note: 	stmt 4 D.65860[4] = &s.vy;
+src/nbody.cpp:231:79: note: 	stmt 5 D.65860[5] = &s.vz;
+src/nbody.cpp:231:79: note: 	stmt 6 D.65860[6] = &s.ax;
+src/nbody.cpp:231:79: note: 	stmt 7 D.65860[7] = &s.ay;
+src/nbody.cpp:231:79: note: 	children 0x87b470158
+src/nbody.cpp:231:79: note: node (external) 0x87b470158 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+src/nbody.cpp:231:79: note: 	{ &s.x, &s.y, &s.z, &s.vx, &s.vy, &s.vz, &s.ax, &s.ay }
+src/nbody.cpp:231:79: note: Cost model analysis: 
+src/nbody.cpp:231:79: note: Cost model analysis for part in loop 0:
+  Vector cost: 24
+  Scalar cost: 8
+src/nbody.cpp:231:79: missed: not vectorized: vectorization is not profitable.
+src/nbody.cpp:231:79: missed: splitting region at dominance boundary bb146
+src/nbody.cpp:343:42: note: ***** Analysis failed with vector mode V2DF
+src/nbody.cpp:343:42: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DF
+src/nbody.cpp:343:42: missed: splitting region at dominance boundary bb133
+src/nbody.cpp:347:16: missed: not vectorized: statement can throw an exception: printf ("{\"variant\":\"%s\",\"kernel\":\"%s\",\"n\":%d,\"steps\":%d,\"threads\":%d,\"t_total\":%.6f,\"t_force\":%.6f,\"t_update\":%.6f,\"interactions\":%.0f,\"checksum\":%.17g", "auto", _330, n_853, steps_606, 1, _326, t_force_766, t_update_1153, interactions_201, checksum_1118);
+src/nbody.cpp:353:20: missed: not vectorized: statement can throw an exception: printf (",\"e0\":%.17g,\"e1\":%.17g,\"p0\":[%.6e,%.6e,%.6e],\"p1\":[%.6e,%.6e,%.6e]", e0_115, e1_157, p0$0_306, p0$1_152, p0$2_268, p1$0_798, p1$1_1207, p1$2_1107);
+src/nbody.cpp:355:16: missed: not vectorized: statement can throw an exception: __builtin_puts (&"}"[0]);
+src/nbody.cpp:355:16: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:355:16: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+src/nbody.cpp:355:16: missed: splitting region at dominance boundary bb153
+src/nbody.cpp:340:61: missed: not vectorized: statement can throw an exception: fprintf (__stderrp.18_83, "cannot write %s\n", _329);
+src/nbody.cpp:340:61: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:340:61: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+src/nbody.cpp:340:61: missed: splitting region at dominance boundary bb180
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oaz$D56428$_M_impl$D55744$_M_start_792, _342);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oay$D56428$_M_impl$D55744$_M_start_560, _338);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oax$D56428$_M_impl$D55744$_M_start_158, _334);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_316, _906);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_202, _910);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_208, _914);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1516, _918);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1515, _922);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1514, _926);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1508, _930);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1513, _934);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1512, _938);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (pretmp_1511, _942);
+src/nbody.cpp:37:8: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:37:8: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+src/nbody.cpp:37:8: missed: splitting region at dominance boundary bb134
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_948, _951);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_943, _946);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb191
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb195
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oaz$D56428$_M_impl$D55744$_M_start_792, _346);
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 33
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb196
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb200
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oay$D56428$_M_impl$D55744$_M_start_560, _350);
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 28
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb201
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb205
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (oax$D56428$_M_impl$D55744$_M_start_158, _354);
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 23
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb77
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:795:7: missed: splitting region at dominance boundary bb206
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:2206:24: missed: not vectorized: statement can throw an exception: std::__throw_length_error ("cannot create std::vector larger than max_size()");
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:2206:24: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/stl_vector.h:2206:24: missed: splitting region at dominance boundary bb17
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_956, _958);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_960, _962);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_964, _966);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_968, _970);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_972, _974);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_976, _978);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_980, _982);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_984, _986);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_988, _990);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/new_allocator.h:183:59: missed: statement clobbers memory: operator delete (_992, _994);
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 18
+src/nbody.cpp:37:8: note: ***** Analysis failed with vector mode V2DI
+src/nbody.cpp:37:8: note: ***** Skipping vector mode V16QI, which would repeat the analysis for V2DI
+src/nbody.cpp:37:8: missed: splitting region at dominance boundary bb188
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: main(int, char**)::<lambda()>::_ZZ4mainENKUlvE_clEv.part.0 ();
+src/nbody.cpp:245:5: note: ***** Analysis failed with vector mode VOID
+src/nbody.cpp:245:5: missed: splitting region at dominance boundary bb12
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&k);
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 14
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: missed: splitting region at dominance boundary bb4
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:1191:25: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:1191:25: missed: splitting region at dominance boundary bb229
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:735:28: missed: not vectorized: statement can throw an exception: std::__throw_logic_error ("basic_string: construction from null is not valid");
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:735:28: note: ***** Analysis failed with vector mode VOID
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&out);
+src/nbody.cpp:245:5: missed: not vectorized: statement can throw an exception: resx 7
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:19: missed: statement clobbers memory: std::__cxx11::basic_string<char>::_M_dispose (&kernel);
+/opt/homebrew/Cellar/gcc/16.1.0/include/c++/16/bits/basic_string.h:920:23: note: ***** Analysis failed with vector mode VOID
